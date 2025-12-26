@@ -1,0 +1,19 @@
+{
+  "greetings": {
+    "patterns": [
+      "hello",
+      "hi",
+      "hey"
+    ],
+    "response": "Hello! How can I help you?",
+    "action": "greet"
+  },
+  "open_applications": {
+    "patterns": [
+      "open (.*)",
+      "start (.*)",
+      "launch (.*)"
+    ],
+    "action": "open_application"
+  }
+}

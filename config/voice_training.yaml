@@ -1,0 +1,63 @@
+# CLAMOR Voice Training Configuration
+
+# Wake words to train
+wake_words:
+  - "clamor"
+  - "hey clamor"
+  - "okay clamor"
+  - "computer"
+
+# Commands to train
+commands:
+  - "open browser"
+  - "read screen"
+  - "volume up"
+  - "volume down"
+  - "take screenshot"
+  - "send email"
+  - "search web"
+  - "emergency"
+  - "help me"
+  - "scroll down"
+  - "scroll up"
+  - "type text"
+  - "open file"
+  - "close window"
+  - "what time is it"
+  - "what can you do"
+
+# Training parameters
+samples_per_phrase: 10
+min_recording_duration: 1.0
+max_recording_duration: 5.0
+
+# Audio processing
+noise_reduction: true
+amplify_audio: true
+target_amplitude: 0.8
+
+# Model training
+model_type: "wake_word_detector"  # Options: wake_word_detector, keyword_spotter, simple_classifier
+training_epochs: 50
+validation_split: 0.2
+learning_rate: 0.001
+
+# Advanced settings
+feature_type: "mfcc"  # Options: mfcc, spectrogram, raw_audio
+mfcc_parameters:
+  numcep: 13
+  nfilt: 26
+  winlen: 0.025
+  winstep: 0.01
+
+# Voice customization
+user_profile:
+  name: "User"
+  age_group: "adult"  # Options: child, teenager, adult, senior
+  accent: "neutral"   # Options: neutral, regional
+  speaking_rate: "normal"  # Options: slow, normal, fast
+
+# Training schedule
+auto_train: true
+retrain_interval_days: 30
+min_samples_for_retraining: 50

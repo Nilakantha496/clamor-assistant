@@ -1,0 +1,1 @@
+"""CLAMOR Assistant module"""

@@ -1,0 +1,22 @@
+{
+  "name": "User",
+  "created": "2024-01-01T00:00:00",
+  "accessibility_needs": [
+    "voice_control",
+    "hands_free"
+  ],
+  "preferences": {
+    "voice_speed": 150,
+    "voice_volume": 0.9,
+    "wake_word": "clamor",
+    "confirm_destructive": true,
+    "read_feedback": true
+  },
+  "custom_commands": {},
+  "emergency_contacts": [],
+  "usage_stats": {
+    "total_commands": 0,
+    "favorite_commands": [],
+    "session_count": 0
+  }
+}

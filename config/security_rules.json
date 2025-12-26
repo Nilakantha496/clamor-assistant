@@ -1,0 +1,6 @@
+{
+  "access_control": {
+    "require_authentication": true,
+    "session_timeout_minutes": 60
+  }
+}

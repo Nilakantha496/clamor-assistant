@@ -1,0 +1,59 @@
+accessibility:
+  confirmation_required: true
+  emergency_mode: true
+  screen_reader: true
+  voice_feedback: true
+ai:
+  api_key: ''
+  local_model: llama-2-7b
+  mode: local
+  model: gpt-3.5-turbo
+  online_provider: openai
+emergency:
+  auto_call_911: false
+  contacts:
+  - email: emergency1@example.com
+    name: Emergency Contact 1
+    phone: '+1234567890'
+  location_sharing: true
+security:
+  backup_enabled: true
+  encryption: true
+  log_retention_days: 30
+  session_timeout: 3600
+speech_recognition:
+  energy_threshold: 300
+  engine: google
+  phrase_time_limit: 10
+  timeout: 5
+system:
+  allowed_operations:
+  - file_operations
+  - application_control
+  - system_settings
+  confirm_destructive: true
+  restricted_paths:
+  - /system
+  - /windows
+  - /etc
+user:
+  custom_shortcuts:
+    browser: open chrome
+    documents: open documents folder
+    email: open outlook
+  disabilities:
+  - limited_mobility
+  - no_hand_use
+  name: User
+  preferred_commands:
+  - open
+  - read
+  - scroll
+  - type
+  - search
+voice:
+  engine: pyttsx3
+  language: en-US
+  rate: 150
+  volume: 0.9
+  wake_word: clamor

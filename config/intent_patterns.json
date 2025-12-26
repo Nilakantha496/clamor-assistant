@@ -1,0 +1,92 @@
+{
+  "greeting": [
+    "hello",
+    "hi",
+    "hey",
+    "good morning",
+    "good afternoon",
+    "good evening",
+    "how are you"
+  ],
+  "goodbye": [
+    "goodbye",
+    "bye",
+    "see you",
+    "farewell",
+    "take care"
+  ],
+  "open_application": [
+    "open (app|application|program) {app_name}",
+    "start {app_name}",
+    "launch {app_name}",
+    "run {app_name}"
+  ],
+  "close_application": [
+    "close (app|application|program) {app_name}",
+    "exit {app_name}",
+    "quit {app_name}",
+    "stop {app_name}"
+  ],
+  "file_operation": [
+    "create (file|document) {file_name}",
+    "open file {file_name}",
+    "delete file {file_name}",
+    "rename file {old_name} to {new_name}",
+    "move file {file_name} to {destination}",
+    "copy file {file_name} to {destination}",
+    "search for files named {search_term}",
+    "list files in {directory}"
+  ],
+  "web_search": [
+    "search (for|) {query} on (google|the internet|web)",
+    "google {query}",
+    "find information about {query}",
+    "look up {query}"
+  ],
+  "system_control": [
+    "shutdown (computer|system)",
+    "restart (computer|system)",
+    "sleep (computer|system)",
+    "lock (computer|system)",
+    "increase volume",
+    "decrease volume",
+    "mute volume",
+    "unmute volume",
+    "take screenshot",
+    "show (my|) screen"
+  ],
+  "accessibility": [
+    "read (screen|text|document)",
+    "scroll (up|down|left|right)",
+    "magnify (screen|text)",
+    "zoom (in|out)",
+    "type {text}",
+    "click (button|link|icon) {target}",
+    "navigate to {location}"
+  ],
+  "emergency": [
+    "emergency",
+    "help me",
+    "call for help",
+    "911",
+    "contact emergency services",
+    "I need help",
+    "accident",
+    "medical emergency"
+  ],
+  "email": [
+    "send email to {recipient}",
+    "compose email",
+    "read (my|) emails",
+    "check email",
+    "reply to email",
+    "forward email"
+  ],
+  "question": [
+    "what (time|date|day) is it",
+    "how (are you|is it going)",
+    "who are you",
+    "what can you do",
+    "tell me about {topic}"
+  ]
+}
